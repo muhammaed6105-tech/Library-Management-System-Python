@@ -1,3 +1,67 @@
+muhammaed6105-tech
+Library-Management-System-Python
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+Files
+Go to file
+t
+T
+Library_Management_System
+__pycache__
+database.cpython-313.pyc
+main.cpython-313.pyc
+tests
+README.md
+database.py
+main.py
+README.md
+Library-Management-System-Python/Library_Management_System
+/
+README.md
+in
+main
+
+Edit
+
+Preview
+Indent mode
+
+Spaces
+Indent size
+
+2
+Line wrap mode
+
+Soft wrap
+Editing README.md file contents
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
 # Library Management System
 
 A desktop-based Library Management System built with **Python**, **Tkinter** and **SQLite**. It provides a graphical interface for maintaining a small book inventory and tracking book issue/return status.
@@ -18,33 +82,7 @@ A desktop-based Library Management System built with **Python**, **Tkinter** and
 No third-party Python packages are required.
 
 ## Run the application
-1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Run:
-
-   ```bash
-   python main.py
-   ```
-
-The application creates `library.db` in the project folder automatically on first launch.
-
-## Run the database tests
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-## Project structure
-
-```text
-Library_Management_System/
-├── main.py              # Tkinter desktop interface and application actions
-├── database.py          # SQLite database operations
-├── tests/
-│   └── test_database.py # Automated tests for database operations
-├── README.md
-└── .gitignore
-```
-
-## Scope and limitations
-This is an academic desktop application intended for learning and demonstration. It uses a local SQLite database and does not include user authentication, network/multi-user access, barcode scanning, or cloud synchronisation. The automated tests cover the database layer; the graphical interface should also be manually checked on a desktop with Tkinter available.
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+No file chosen
+Attach files by dragging & dropping, selecting or pasting them.
+File successfully deleted. 
